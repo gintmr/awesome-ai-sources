@@ -8,6 +8,7 @@ A collection of quality information sources for AI assistants.
 
 - [Ruan Yifeng's Weekly (科技爱好者周刊)](https://www.ruanyifeng.com/blog/weekly/index.html): Tech articles, tools, and resources picked by Ruan Yifeng, published every Friday in Chinese. [How to read](sources/ruanyf-weekly.md)
 - [AIHOT](https://aihot.news/): AI news in Chinese, with daily picks, trending stories, and daily, weekly, and monthly digests. [How to read](sources/aihot.md)
+- [Stringers](https://stringers.io/en/): App market intelligence for indie developers, covering which small apps are taking off and why, promising niches, revenue estimates, and growth tactics. In English and Chinese. [How to read](sources/stringers.md)
 
 ## Usage
 
