@@ -1,24 +1,26 @@
 # Awesome AI Sources
 
-给 AI 用的优质信息来源合集。
+English | [中文](README.zh-CN.md)
 
-## 收录
+A collection of quality information sources for AI assistants.
 
-- [科技爱好者周刊](https://www.ruanyifeng.com/blog/weekly/index.html)：阮一峰每周五发布的科技文章、工具和资源推荐。[读取说明](sources/ruanyf-weekly.md)
-- [AIHOT](https://aihot.news/)：中文 AI 资讯，有每日精选、热点、日报、周报和月报。[读取说明](sources/aihot.md)
+## Sources
 
-## 用法
+- [Ruan Yifeng's Weekly (科技爱好者周刊)](https://www.ruanyifeng.com/blog/weekly/index.html): Tech articles, tools, and resources picked by Ruan Yifeng, published every Friday in Chinese. [How to read](sources/ruanyf-weekly.md)
+- [AIHOT](https://aihot.news/): AI news in Chinese, with daily picks, trending stories, and daily, weekly, and monthly digests. [How to read](sources/aihot.md)
 
-把下面这段发给 AI：
+## Usage
+
+Send this to your AI:
 
 ```text
 https://github.com/gintmr/awesome-ai-sources
 
-先读这个仓库的 README，按我的问题挑选来源，再按“读取说明”获取最新内容。回答时附上原文链接和日期。
+Read this repository's README, pick the sources that fit my question, then follow the matching guide in sources/ to get the latest content. Include original links and dates in your answer.
 
-我的问题：
+My question:
 ```
 
-## 许可证
+## License
 
-[MIT + NO CLAUDE](LICENSE)：任何人都可以自由使用，Anthropic 及其关联方除外。
+[MIT + NO CLAUDE](LICENSE): free for anyone to use, except Anthropic and its affiliates.
